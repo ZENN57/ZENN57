@@ -1,5 +1,10 @@
 <p align="center">
-  <img src="./terminal.svg" width="480" alt="LAIN (ZENN57), programmer pemula">
+  <b>Hanya seorang programmer pemula.</b><br><br>
+  Kalau error, kadang sedih,<br>
+  kadang pengen tutup Termux terus tidur.<br>
+  Tapi besoknya dibuka lagi,<br>
+  dibaca lagi errornya, dicoba lagi.<br><br>
+  <i>Pelan nggak apa-apa, yang penting jalan.</i>
 </p>
 
 <p align="center">
@@ -33,14 +38,9 @@
 </p>
 
 <p align="center">
-  <b>Hanya seorang programmer pemula.</b><br><br>
-  Kalau error, kadang sedih,<br>
-  kadang pengen tutup Termux terus tidur.<br>
-  Tapi besoknya dibuka lagi,<br>
-  dibaca lagi errornya, dicoba lagi.<br><br>
-  <i>Pelan nggak apa-apa, yang penting jalan.</i>
+  <img src="./terminal.svg" width="480" alt="LAIN (ZENN57), programmer pemula">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ZENN57/ZENN57/output/snake.svg" width="100%" alt="snake">
+  <img src="https://raw.githubusercontent.com/ZENN57/ZENN57/output/snake.svg" width="100%" alt="cacing kontribusi">
 </p>
