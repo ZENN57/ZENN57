@@ -1,10 +1,15 @@
 <p align="center">
+  <p align="center">
   <b>Hanya seorang programmer pemula.</b><br><br>
-  Kalau error, kadang sedih,<br>
-  kadang pengen tutup Termux terus tidur.<br>
-  Tapi besoknya dibuka lagi,<br>
-  dibaca lagi errornya, dicoba lagi.<br><br>
-  <i>Pelan nggak apa-apa, yang penting jalan.</i>
+  Malam makin larut, kepala makin berat,<br>
+  dan layar masih penuh tulisan merah.<br>
+  Kadang rasanya pengen nyerah aja<br>
+  pas ngelihat error yang nggak kelar-kelar.<br><br>
+  Tapi di balik rasa lelah ini,<br>
+  <b>selalu ada alasan buat tetep bertahan—</b><br>
+  <i>pelan-pelan ngetik ulang, nyoba lagi, sampai akhirnya jalan.</i>
+</p>
+
 </p>
 
 <p align="center">
@@ -38,7 +43,7 @@
 </p>
 
 <p align="center">
-  <img src="./terminal.svg" width="480" alt="LAIN (ZENN57), programmer pemula">
+  <img src="./terminal.svg" width="480" alt="LAIN (ZENN57), cuman programmer pemula">
 </p>
 
 <p align="center">
