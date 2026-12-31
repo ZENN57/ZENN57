@@ -11,7 +11,7 @@
 
 <p align="center">
   <b>Ngoding & desain</b><br><br>
-  <img src="https://img.shields.io/badge/Termux-2E3440?style=for-the-badge" alt="Termux">
+  <img src="https://raw.githubusercontent.com/termux/termux-app/master/fastlane/metadata/android/en-US/images/icon.png" height="28" alt="Termux" title="Termux"> <img src="https://img.shields.io/badge/Termux-2E3440?style=for-the-badge" alt="Termux">
   <img src="https://img.shields.io/badge/Acode-2B7DE9?style=for-the-badge&logo=acode&logoColor=white" alt="Acode">
   <img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit">
   <img src="https://img.shields.io/badge/Figma-A259FF?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
   <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek">
-  <img src="https://img.shields.io/badge/Antigravity-0F9D8A?style=for-the-badge" alt="Antigravity">
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/antigravity-color.svg" height="28" alt="Antigravity" title="Antigravity"> <img src="https://img.shields.io/badge/Antigravity-0F9D8A?style=for-the-badge" alt="Antigravity">
   <img src="https://img.shields.io/badge/Qwen-615CED?style=for-the-badge&logo=qwen&logoColor=white" alt="Qwen">
 </p>
 
