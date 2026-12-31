@@ -7,7 +7,7 @@
 <text class="l" style="animation-delay:1.3s" x="20" y="98">lain (ZENN57)</text>
 <clipPath id="k2"><rect x="20" y="108" height="22" width="0"><animate attributeName="width" from="0" to="97" begin="1.7s" dur="0.72s" fill="freeze"/></rect></clipPath>
 <text class="p" x="20" y="124" clip-path="url(#k2)">$ uname -a</text>
-<text class="l" style="animation-delay:2.8s" x="20" y="150">linux, ubuntu, termux di hp</text>
+<text class="l" style="animation-delay:2.8s" x="20" y="150">linux, ubuntu</text>
 <clipPath id="k4"><rect x="20" y="160" height="22" width="0"><animate attributeName="width" from="0" to="116" begin="3.2s" dur="0.90s" fill="freeze"/></rect></clipPath>
 <text class="p" x="20" y="176" clip-path="url(#k4)">$ ls skills/</text>
 <text class="l" style="animation-delay:4.4s" x="20" y="202">html  css  javascript</text>
